@@ -1,0 +1,71 @@
+import React from "react";
+import styled from "styled-components";
+// import katy from "./../../assets/img/katy.svg";
+import { Link, NavLink } from "react-router-dom";
+import Mail from "../../assets/icons/mail.svg?react";
+import { globalPadding } from "../../styles/globalCustom";
+
+const StyledHeader = styled.div`
+  ${globalPadding};
+  mix-blend-mode: difference;
+  position: fixed;
+  width: 100vw;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  z-index: 100;
+  a {
+    color: white;
+    img {
+      margin: 0 0 4px 1px;
+      width: 72px;
+    }
+    @media (max-width: 800px) {
+      font-size: 12px;
+    }
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    @media (max-width: 750px) {
+      gap: 20px;
+    }
+    a {
+      color: #ffffff69;
+      &.active {
+        color: white;
+        text-decoration: line-through;
+      }
+    }
+  }
+`;
+
+const Header = () => {
+  return (
+    <StyledHeader>
+      <Link to="/" className="text-h6">
+        {/* <img src={katy} alt="logo" /> */}
+        <span className="name">SARAN RAJ</span>
+        <br />
+        {/* <span className="text-description">Paris, France</span> */}
+      </Link>
+      <nav>
+        {/* <NavLink className="text-h6" to="/labs">
+          ( LABS ){" "}
+        </NavLink> */}
+        <NavLink className="text-h6" to="/about">
+          [ ABOUT ]{" "}
+        </NavLink>
+        <div className="mail">
+          <a href="mailto:sharanrajsharanraj23@gmail.com">
+            <Mail />
+          </a>
+        </div>
+      </nav>
+    </StyledHeader>
+  );
+};
+
+export default Header;

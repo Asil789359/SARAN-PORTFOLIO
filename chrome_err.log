@@ -1,0 +1,3 @@
+[29108:27732:1218/174436.702:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
+[29108:27732:1218/174439.592:INFO:CONSOLE:495] "[vite] connecting...", source: http://localhost:3001/@vite/client (495)
+[29108:27732:1218/174439.826:INFO:CONSOLE:618] "[vite] connected.", source: http://localhost:3001/@vite/client (618)
