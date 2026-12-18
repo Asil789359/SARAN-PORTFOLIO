@@ -41,12 +41,12 @@ import typeVisual1 from "./assets/img/works/type/visual1.jpg"
 import Lea from "./components/projects/Lea"
 import LeaCover from "./assets/img/works/covers/lea.jpg"
 import LeaCoverSmall from "./assets/img/works/covers-small/lea-min.jpg"
-import LeaVisual1 from "./assets/img/works/Lea/visual1.jpg"
+import LeaVisual1 from "./assets/img/works/lea/visual1.jpg"
 
 import Ley from "./components/projects/Ley"
 import LeyCover from "./assets/img/works/covers/ley.jpg"
 import LeyCoverSmall from "./assets/img/works/covers-small/ley-min.jpg"
-import LeyVisual1 from "./assets/img/works/Ley/visual1.jpg"
+import LeyVisual1 from "./assets/img/works/ley/visual1.jpg"
 
 
 // import Poterie from "./components/projects/Poterie"
